@@ -3,7 +3,8 @@
 # Hi, I'm Dulana Pitiwaduge
 
 **Electronics & Telecommunication Engineering Undergraduate**  
-University of Moratuwa · Research Intern at Singapore Management University (SMU)
+University of Moratuwa  
+Research Intern at Singapore Management University (SMU) and SMART – M3S
 
 *Intelligent sensing · Embedded systems · Electronic hardware · Signal processing*
 
