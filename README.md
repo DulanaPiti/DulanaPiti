@@ -17,7 +17,7 @@ Research Intern at Singapore Management University (SMU) and SMART – M3S
 
 I'm an electronics and telecommunication engineering undergraduate with an interest in developing intelligent sensing systems that bridge the physical and digital worlds. My current research and engineering work focuses on sensor integration, wearable devices, optoelectronic instrumentation, and embedded hardware.
 
-I enjoy working across the full engineering workflow — from understanding sensing principles and selecting components to designing circuits, developing firmware, processing signals, and validating experimental setups.
+I enjoy working across the full engineering workflow, from understanding sensing principles and selecting components to designing circuits, developing firmware, processing signals, and validating experimental setups.
 
 ## Current research & engineering focus
 
